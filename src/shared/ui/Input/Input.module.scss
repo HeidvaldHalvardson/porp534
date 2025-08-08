@@ -1,0 +1,55 @@
+@use '@/app/styles/variables/variables' as *;
+
+.Input {
+    display: flex;
+    width: 100%;
+    position: relative;
+    justify-content: space-between;
+    gap: 20px;
+
+    .label {
+        color: $black;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 5px 0;
+        cursor: pointer;
+    }
+
+    .inputWrapper {
+        position: relative;
+
+        .input {
+            height: 35px;
+            width: 100%;
+            padding: 8px;
+            color: $black;
+            border: 1px solid $gray;
+            border-radius: 8px;
+            font-size: 16px;
+            line-height: 19.36px;
+
+            &__error {
+                border: 1px solid $red;
+            }
+        }
+
+        .eye {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            z-index: $password-eye-z-index;
+            transform: translateY(-50%);
+        }
+    }
+
+    .error {
+        position: absolute;
+        top: 100%;
+        padding-top: 4px;
+        font-size: 11px;
+        line-height: 13px;
+        color: $red;
+    }
+}

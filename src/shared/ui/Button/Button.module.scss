@@ -1,0 +1,44 @@
+@use '@/app/styles/variables/variables' as *;
+
+.Button {
+    border-radius: 12px;
+    padding: 10px;
+
+    font-size: 14px;
+
+    &:disabled {
+        background-color: $gray;
+    }
+}
+
+.primary {
+    background-color: $primary-button;
+    color: $white;
+
+    &:hover {
+        opacity: 0.8;
+    }
+
+    &:active {
+        opacity: 1;
+        background-color: transparent;
+        color: $black;
+        outline: 1px solid $primary-button;
+    }
+}
+
+.red {
+    background-color: $red;
+    color: $white;
+
+    &:hover {
+        opacity: 0.8;
+    }
+
+    &:active {
+        opacity: 1;
+        background-color: transparent;
+        color: $red;
+        outline: 1px solid #6c1417;
+    }
+}
